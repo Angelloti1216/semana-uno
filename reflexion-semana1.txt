@@ -1,1 +1,9 @@
-ECHO est� activado.
+El uso responsable de la información en internet ayuda a compartir contenido verdadero y seguro.
+Esto se relaciona con la participación ciudadana porque las personas pueden opinar de forma crítica y respetuosa.
+Además, permite que la sociedad tome mejores decisiones frente a diferentes situaciones.
+En el trabajo técnico también es importante la responsabilidad y la organización.
+Herramientas como Git ayudan a guardar cambios y mantener orden en los proyectos.
+Gracias a Git, varias personas pueden trabajar en equipo sin perder información.
+Cada cambio queda registrado, lo que mejora el control y la colaboración.
+Tanto en internet como en Git se necesita ética y compromiso.
+La tecnología facilita la comunicación y el trabajo organizado entre las personas.
